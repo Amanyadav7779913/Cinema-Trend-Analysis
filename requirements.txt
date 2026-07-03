@@ -1,0 +1,9 @@
+# requirements.txt
+requests
+pandas
+tqdm
+python-dateutil
+dash
+plotly
+pyarrow
+
